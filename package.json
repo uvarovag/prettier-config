@@ -1,11 +1,11 @@
 {
     "name": "@uvarovag/prettier-config",
-    "version": "1.0.7",
+    "version": "1.0.8",
     "description": "Shared Prettier configuration for TypeScript and React projects",
     "main": "index.js",
     "type": "module",
     "scripts": {
-        "fix": "npm pkg fix",
+        "test": "node --input-type=module -e \"await import('./index.js')\"",
         "deploy": "npm publish"
     },
     "keywords": [
@@ -28,5 +28,11 @@
     },
     "peerDependencies": {
         "prettier": "^3.4.1"
-    }
+    },
+    "exports": {
+        ".": "./index.js"
+    },
+    "files": [
+        "index.js"
+    ]
 }
